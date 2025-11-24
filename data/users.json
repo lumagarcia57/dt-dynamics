@@ -1,0 +1,23 @@
+[
+  {
+    "id": "1763396579775",
+    "name": "David Sousa Fernandes",
+    "email": "davidsou.fer@gmail.com",
+    "password": "df9e0227cf8ef40c39b47e224b8187cd:0d175ca20c22a6e46bb7d6cedcce7f7d6f2bf9c9f9dc323ab83d99d8de2b107b78b028e61dcea9de2b8dae3982afaed366eaccd01a15a0f9c17f320d9abee266",
+    "createdAt": "2025-11-17T16:22:59.775Z"
+  },
+  {
+    "id": "1763397780797",
+    "name": "Luma Garcia",
+    "email": "luma@dtdynamics.com",
+    "password": "ea0c93f9c9ad4c9fa9d1914bb7c276b2:2ce690da4fac9763016a70012ae2a730587d1beaadf317411f154b7d1ba526af7d5e472111e595e94836cff5d0a5b509a469d90c95d6493f09c8189a650574f3",
+    "createdAt": "2025-11-17T16:43:00.797Z"
+  },
+  {
+    "id": "1763920678108",
+    "name": "Rebeca",
+    "email": "rebeca@dtdynamics.com",
+    "password": "43af2059f0c89c1e5e821ec829a978fd:dd69d318df6c0676dcc81fa607b65156b51b7499dc7456922f4c7d3439bbd4a5afb6735696a761368c091fc0c1cec5a3ba7877b24bc21cf707f1eb2480b8bfaa",
+    "createdAt": "2025-11-23T17:57:58.108Z"
+  }
+]
